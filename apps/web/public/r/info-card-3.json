@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "info-card-3",
+  "type": "registry:ui",
+  "title": "Info Card",
+  "description": "Info Card — Polished content card component featuring media preview, structured header, description, and interactive Tailwind CSS actions.",
+  "author": "Liber UI",
+  "categories": [
+    "card"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/info-card-3.tsx",
+      "content": "import * as React from \"react\"\n\nfunction InfoCard3({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"info-card-3\"\n      className={className}\n      {...props}\n    >\n      <div className=\"bg-white rounded shadow max-w-md mx-auto\">\r\n          <header className=\"p-4\">\r\n              <img src=\"https://via.placeholder.com/200\" className=\"float-left rounded-full w-10 h-10 m-1 mr-3\" />\r\n              <h3 className=\"text-lg font-bold\">Island Holiday Escape</h3>\r\n              <p className=\"text-sm text-gray-600\">5 nights (inc flights) from $1999</p>\r\n          </header>\r\n      \r\n          <section>\r\n              <img src=\"https://via.placeholder.com/400x250\" className=\"w-full\" />\r\n              <p className=\"text-sm text-gray-600 p-4\">Omnis consectetur voluptatem labore aut et vel itaque recusandae. Et\r\n                  molestiae iure qui et nihil minus nes ciunt.</p>\r\n          </section>\r\n      \r\n          <footer className=\"p-4\">\r\n              <a href=\"#\" className=\"uppercase font-bold text-sm text-blue-700 hover:underline mr-3\">Book Online</a>\r\n              <a href=\"#\" className=\"uppercase font-bold text-sm text-blue-700 hover:underline\">More Info</a>\r\n              <a href=\"#\" className=\"float-right\"><img src=\"https://img.icons8.com/flat_round/24/000000/share--v1.png\"/></a>\r\n              <a href=\"#\" className=\"float-right mr-3\"><img src=\"https://img.icons8.com/flat_round/24/000000/hearts.png\"/></a>\r\n          </footer>\r\n      </div>\n    </div>\n  )\n}\n\nexport { InfoCard3 }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "card"
+    ],
+    "rawHtml": "<div class=\"bg-white rounded shadow max-w-md mx-auto\">\r\n    <header class=\"p-4\">\r\n        <img src=\"https://via.placeholder.com/200\" class=\"float-left rounded-full w-10 h-10 m-1 mr-3\" />\r\n        <h3 class=\"text-lg font-bold\">Island Holiday Escape</h3>\r\n        <p class=\"text-sm text-gray-600\">5 nights (inc flights) from $1999</p>\r\n    </header>\r\n\r\n    <section>\r\n        <img src=\"https://via.placeholder.com/400x250\" class=\"w-full\" />\r\n        <p class=\"text-sm text-gray-600 p-4\">Omnis consectetur voluptatem labore aut et vel itaque recusandae. Et\r\n            molestiae iure qui et nihil minus nes ciunt.</p>\r\n    </section>\r\n\r\n    <footer class=\"p-4\">\r\n        <a href=\"#\" class=\"uppercase font-bold text-sm text-blue-700 hover:underline mr-3\">Book Online</a>\r\n        <a href=\"#\" class=\"uppercase font-bold text-sm text-blue-700 hover:underline\">More Info</a>\r\n        <a href=\"#\" class=\"float-right\"><img src=\"https://img.icons8.com/flat_round/24/000000/share--v1.png\"/></a>\r\n        <a href=\"#\" class=\"float-right mr-3\"><img src=\"https://img.icons8.com/flat_round/24/000000/hearts.png\"/></a>\r\n    </footer>\r\n</div>"
+  }
+}

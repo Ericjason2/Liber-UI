@@ -1,34 +1,149 @@
 "use client";
-import React, { useState, useEffect, useRef, useMemo } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Search, CornerDownLeft, Sparkles, Box, Layout, Palette, Type } from "lucide-react";
-import { searchCatalog, type SearchDoc } from "@/lib/search";
+import { Search, CornerDownLeft, Sparkles, Box, Zap, Palette, Type } from "lucide-react";
+import type { SearchDoc } from "@/lib/search";
 import { useToast } from "@/context/ToastContext";
+import { getCliCommand, usePackageManager } from "@/lib/package-manager";
 
 interface CommandPaletteProps {
   open: boolean;
   onClose: () => void;
 }
 
+const DEFAULT_QUICK_ITEMS: SearchDoc[] = [
+  {
+    id: "logo-react",
+    slug: "react",
+    name: "React",
+    description: "JavaScript library for building user interfaces.",
+    kind: "logo",
+    category: "frontend",
+    tags: ["react", "ui"],
+    url: "/logos/react",
+  },
+  {
+    id: "logo-nextjs",
+    slug: "nextjs",
+    name: "Next.js",
+    description: "The React Framework for the Web.",
+    kind: "logo",
+    category: "frontend",
+    tags: ["nextjs", "react"],
+    url: "/logos/nextjs",
+  },
+  {
+    id: "logo-typescript",
+    slug: "typescript",
+    name: "TypeScript",
+    description: "Typed superset of JavaScript that compiles to plain JavaScript.",
+    kind: "logo",
+    category: "languages",
+    tags: ["typescript", "ts"],
+    url: "/logos/typescript",
+  },
+  {
+    id: "logo-docker",
+    slug: "docker",
+    name: "Docker",
+    description: "Platform for developing, shipping, and running applications in containers.",
+    kind: "logo",
+    category: "devops",
+    tags: ["docker", "containers"],
+    url: "/logos/docker",
+  },
+  {
+    id: "anim-scale-up-center",
+    slug: "scale-up-center",
+    name: "Scale Up Center",
+    description: "Smooth focal expansion originating from the center.",
+    kind: "animation",
+    category: "basic",
+    tags: ["animation", "scale"],
+    url: "/animations#scale-up-center",
+  },
+  {
+    id: "component-button",
+    slug: "button",
+    name: "Button",
+    description: "Primary, outline, secondary, ghost and destructive button primitives.",
+    kind: "component",
+    category: "buttons",
+    tags: ["button", "ui"],
+    url: "/components#button",
+  },
+  {
+    id: "theme-neutral",
+    slug: "theme-neutral",
+    name: "Neutral",
+    description: "Pure grayscale palette with deep contrast for technical applications.",
+    kind: "theme",
+    category: "standard",
+    tags: ["theme", "palette"],
+    url: "/themes#palette-neutral",
+  },
+  {
+    id: "font-geist",
+    slug: "font-geist",
+    name: "Geist",
+    description: "Precision grotesque sans-serif crafted for developer interfaces.",
+    kind: "font",
+    category: "sans",
+    tags: ["font", "typography"],
+    url: "/fonts/geist",
+  },
+];
+
 export function CommandPalette({ open, onClose }: CommandPaletteProps) {
   const [query, setQuery] = useState("");
+  const [fetchedResults, setFetchedResults] = useState<SearchDoc[]>([]);
   const [selectedIndex, setSelectedIndex] = useState(0);
   const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
   const { toast } = useToast();
+  const [pm] = usePackageManager();
 
-  const results = useMemo(() => {
-    return searchCatalog(query, 8);
-  }, [query]);
+  const results = query.trim() ? fetchedResults : DEFAULT_QUICK_ITEMS;
 
   useEffect(() => {
-    if (open) {
-      const timer = setTimeout(() => {
-        inputRef.current?.focus();
-      }, 50);
-      return () => clearTimeout(timer);
-    }
+    const trimmed = query.trim();
+    if (!open || !trimmed) return;
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => {
+      fetch(`/api/search?q=${encodeURIComponent(trimmed)}&limit=8`, {
+        signal: controller.signal,
+      })
+        .then((res) => (res.ok ? res.json() : Promise.reject(new Error("Search error"))))
+        .then((data: { results?: SearchDoc[] }) => {
+          if (Array.isArray(data.results)) {
+            setFetchedResults(data.results);
+            setSelectedIndex(0);
+          }
+        })
+        .catch(() => {
+          // Ignore aborted requests
+        });
+    }, 120);
+
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [query, open]);
+
+  useEffect(() => {
+    if (!open) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const timer = setTimeout(() => {
+      inputRef.current?.focus();
+    }, 50);
+    return () => {
+      clearTimeout(timer);
+      document.body.style.overflow = prevOverflow;
+    };
   }, [open]);
 
   useEffect(() => {
@@ -56,7 +171,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
       } else if (e.key === "Tab" && results[selectedIndex]) {
         e.preventDefault();
         const item = results[selectedIndex];
-        navigator.clipboard.writeText(`npx @liber-ui/cli add ${item.slug}`);
+        navigator.clipboard.writeText(getCliCommand(pm, `add ${item.slug}`));
         toast(`Copied install command for ${item.name}`);
         onClose();
       }
@@ -64,7 +179,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [open, results, selectedIndex, router, onClose, toast]);
+  }, [open, results, selectedIndex, router, onClose, toast, pm]);
 
   if (!open) return null;
 
@@ -72,19 +187,24 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
     switch (kind) {
       case "logo":
         return <Sparkles className="h-4 w-4 text-neutral-400" />;
-      case "block":
-        return <Layout className="h-4 w-4 text-neutral-400" />;
+      case "animation":
+        return <Zap className="h-4 w-4 text-neutral-400" />;
       case "component":
         return <Box className="h-4 w-4 text-neutral-400" />;
       case "theme":
         return <Palette className="h-4 w-4 text-neutral-400" />;
       case "font":
         return <Type className="h-4 w-4 text-neutral-400" />;
+      default:
+        return <Zap className="h-4 w-4 text-neutral-400" />;
     }
   };
 
   return (
     <div
+      role="dialog"
+      aria-modal="true"
+      aria-label="Search catalog"
       className="fixed inset-0 z-50 flex items-start justify-center pt-20 sm:pt-28 bg-black/40 dark:bg-black/80 backdrop-blur-none animate-in fade-in"
       onClick={onClose}
     >
@@ -102,7 +222,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
               setQuery(e.target.value);
               setSelectedIndex(0);
             }}
-            placeholder="Search logos, blocks, components, themes, fonts..."
+            placeholder="Search logos, animations, components, themes, fonts..."
             className="w-full bg-transparent text-sm text-foreground placeholder:text-muted-foreground focus:outline-none"
           />
           <kbd className="hidden sm:inline-block text-[10px] font-mono border border-border rounded-[6px] px-1.5 py-0.5 text-muted-foreground">

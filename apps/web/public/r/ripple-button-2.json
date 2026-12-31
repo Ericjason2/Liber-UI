@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ripple-button-2",
+  "type": "registry:ui",
+  "title": "Ripple Button",
+  "description": "Ripple Button — Interactive call-to-action component featuring smooth transitions, state variants, and clean Tailwind classes.",
+  "author": "Liber UI",
+  "categories": [
+    "button"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/ripple-button-2.tsx",
+      "content": "import * as React from \"react\"\n\nfunction RippleButton2({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"ripple-button-2\"\n      className={className}\n      {...props}\n    >\n      \n      \n      <div className=\"relative w-screen h-screen flex items-center justify-center bg-gray-800\">\n        <button type=\"button\" id=\"bt\"\n              className=\"rounded px-5 py-3 min-w-max  overflow-hidden shadow relative bg-indigo-500 text-white hover:bg-opacity-90\">\n              Button text\n          </button>\n      </div>\n    </div>\n  )\n}\n\nexport { RippleButton2 }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "button"
+    ],
+    "rawHtml": "<!-- credit: Jan Vítů https://codepen.io/vituja1/pen/oNWzNwq -->\n\n<div class=\"relative w-screen h-screen flex items-center justify-center bg-gray-800\">\n  <button type=\"button\" id=\"bt\"\n        class=\"rounded px-5 py-3 min-w-max  overflow-hidden shadow relative bg-indigo-500 text-white hover:bg-opacity-90\">\n        Button text\n    </button>\n</div>\n\n\n<script>\n  function rippleEffect(event) {\n        const btn = event.currentTarget;\n\n        const circle = document.createElement(\"span\");\n        const diameter = Math.max(btn.clientWidth, btn.clientHeight);\n        const radius = diameter / 2;\n\n        circle.style.width = circle.style.height = `${diameter}px`;\n        circle.style.left = `${event.clientX - (btn.offsetLeft + radius)}px`;\n        circle.style.top = `${event.clientY - (btn.offsetTop + radius)}px`;\n        circle.classList.add(\"ripple\");\n\n        const ripple = btn.getElementsByClassName(\"ripple\")[0];\n\n        if (ripple) {\n            ripple.remove();\n        }\n\n        btn.appendChild(circle);\n    }\n\n    const btn = document.getElementById(\"bt\");\n    btn.addEventListener(\"click\", rippleEffect);\n</script>"
+  }
+}

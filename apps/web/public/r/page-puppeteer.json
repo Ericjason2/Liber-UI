@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "page-puppeteer",
+  "type": "registry:ui",
+  "title": "Page puppeteer",
+  "description": "Page puppeteer — User profile card or bio section presenting avatars, user credentials, badges, and social statistics.",
+  "author": "Liber UI",
+  "categories": [
+    "profile"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/page-puppeteer.tsx",
+      "content": "import * as React from \"react\"\n\nfunction PagePuppeteer({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"page-puppeteer\"\n      className={className}\n      {...props}\n    >\n      <div className=\"flex flex-col\">\n        <div className=\"flex items-center justify-between bg-slate-200 p-4\">\n          <div className=\"flex items-center space-x-4\">\n            <span>Ini ikon</span>\n            <span className=\"font-bold\">REPORT</span>\n          </div>\n        </div>\n      </div>\n    </div>\n  )\n}\n\nexport { PagePuppeteer }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "profile"
+    ],
+    "rawHtml": "<div class=\"flex flex-col\">\n  <div class=\"flex items-center justify-between bg-slate-200 p-4\">\n    <div class=\"flex items-center space-x-4\">\n      <span>Ini ikon</span>\n      <span class=\"font-bold\">REPORT</span>\n    </div>\n  </div>\n</div>"
+  }
+}

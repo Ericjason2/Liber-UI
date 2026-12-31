@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "playstore-button",
+  "type": "registry:ui",
+  "title": "Playstore Button",
+  "description": "Playstore Button — Interactive call-to-action component featuring smooth transitions, state variants, and clean Tailwind classes.",
+  "author": "Liber UI",
+  "categories": [
+    "button"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/playstore-button.tsx",
+      "content": "import * as React from \"react\"\n\nfunction PlaystoreButton({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"playstore-button\"\n      className={className}\n      {...props}\n    >\n      <button className=\"px-3 py-1.5 flex gap-2 items-center rounded-xl outline outline-2\">\n        <div className=\"w-10\">\n          <img className=\"h-full w-full\"  src=\"https://www.svgrepo.com/show/394180/google-play.svg\"  />\n        </div>\n        <div className=\"\">\n          <div className=\"text-sm font-extrabold\">Download on the</div>\n          <div className=\"text-2xl\">Google Play</div>\n        </div>\n      </button>\n    </div>\n  )\n}\n\nexport { PlaystoreButton }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "button"
+    ],
+    "rawHtml": "<button class=\"px-3 py-1.5 flex gap-2 items-center rounded-xl outline outline-2\">\n  <div class=\"w-10\">\n    <img class=\"h-full w-full\"  src=\"https://www.svgrepo.com/show/394180/google-play.svg\" >\n  </div>\n  <div class=\"\">\n    <div class=\"text-sm font-extrabold\">Download on the</div>\n    <div class=\"text-2xl\">Google Play</div>\n  </div>\n</button>"
+  }
+}

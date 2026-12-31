@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "info-card-with-image",
+  "type": "registry:ui",
+  "title": "Info Card with image",
+  "description": "Info Card with image — Polished content card component featuring media preview, structured header, description, and interactive Tailwind CSS actions.",
+  "author": "Liber UI",
+  "categories": [
+    "card"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/info-card-with-image.tsx",
+      "content": "import * as React from \"react\"\n\nfunction InfoCardWithImage({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"info-card-with-image\"\n      className={className}\n      {...props}\n    >\n      <div className=\"bg-white rounded-md shadow-md overflow-hidden p-4 max-w-sm\">\n          <img className=\"w-full\" src=\"https://tailwindflex.com/public/images/profile/118.png?ver=1\" alt=\"Info card image\" />\n          <div className=\"px-6 py-4\">\n              <h2 className=\"text-lg font-bold leading-tight text-gray-900\">\n                  Info Card Title</h2>\n              <p className=\"mt-2 text-gray-600\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor\n                  incididunt ut labore et dolore magna aliqua.</p>\n          </div>\n      </div>\n    </div>\n  )\n}\n\nexport { InfoCardWithImage }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "card"
+    ],
+    "rawHtml": "<div class=\"bg-white rounded-md shadow-md overflow-hidden p-4 max-w-sm\">\n    <img class=\"w-full\" src=\"https://tailwindflex.com/public/images/profile/118.png?ver=1\" alt=\"Info card image\">\n    <div class=\"px-6 py-4\">\n        <h2 class=\"text-lg font-bold leading-tight text-gray-900\">\n            Info Card Title</h2>\n        <p class=\"mt-2 text-gray-600\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor\n            incididunt ut labore et dolore magna aliqua.</p>\n    </div>\n</div>"
+  }
+}

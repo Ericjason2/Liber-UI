@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "clean-hero-section-3",
+  "type": "registry:ui",
+  "title": "Clean hero section",
+  "description": "Clean hero section — High-impact hero section featuring a bold headline, supporting subtitle, and clear calls to action.",
+  "author": "Liber UI",
+  "categories": [
+    "hero"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/clean-hero-section-3.tsx",
+      "content": "import * as React from \"react\"\n\nfunction CleanHeroSection3({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"clean-hero-section-3\"\n      className={className}\n      {...props}\n    >\n      <div\n          className=\"px-7 lg:px-10 max-w-6xl mx-auto flex flex-col gap-y-10 lg:flex-row items-center gap-x-10 justify-center py-10 lg:py-14 dark:bg-gray-800\">\n          <div className=\"lg:w-[650px] lg:px-5 flex flex-col gap-y-5\">\n              <h1\n                  className=\"text-4xl md:text-5xl xl:text-[50px] leading-[1.2] md:max-w-xl md:mx-auto md:text-center lg:text-left lg:mx-0 lg:max-w-full font-semibold dark:text-white\">\n                  Discover the power of streamlined services\n              </h1>\n              <p className=\"text-sm md:max-w-xl md:mx-auto lg:mx-0 lg:max-w-full md:text-center lg:text-left dark:text-gray-300\">\n                  With\n                  efficient services available online, you can simplify your tasks and save valuable time.</p>\n              <div className=\"flex gap-x-5 flex-col gap-y-2.5 lg:flex-row\">\n                  <a href=\"#\"\n                      className=\"flex w-full lg:w-fit items-center text-white justify-center rounded-lg bg-[#1053F3] px-6 py-2.5 font-semibold hover:shadow-lg hover:drop-shadow transition duration-200\"><span>Get\n                          started\n                      </span>\n                  </a>\n                  <a href=\"#\"\n                      className=\"flex w-full lg:w-fit items-center text-[#1053F3] justify-center rounded-lg border border-[#6A65FF] px-6 py-2.5 font-semibold hover:shadow-lg hover:drop-shadow transition duration-200 bg-[#5138EE]/10 dark:text-white dark:bg-transparent dark:border-gray-500/50\"><span>Learn\n                          more\n                      </span>\n                  </a>\n              </div>\n          </div>\n          <div className=\"hero-image md:px-5 lg:px-0 w-full lg:w-1/2 rounded-3xl md:pt-2 lg:pt-0 relative isolate z-10\">\n              <img className=\"rounded-3xl w-full\"\n                  src=\"https://images.unsplash.com/photo-1590650516494-0c8e4a4dd67e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NzEyNjZ8MHwxfHNlYXJjaHwxMnx8c2VydmljZXxlbnwwfDB8fHwxNzEyMjIyNjQ3fDA&ixlib=rb-4.0.3&q=80&w=1080\"\n                  alt=\"\" />\n          </div>\n      </div>\n    </div>\n  )\n}\n\nexport { CleanHeroSection3 }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "hero"
+    ],
+    "rawHtml": "<div\n    class=\"px-7 lg:px-10 max-w-6xl mx-auto flex flex-col gap-y-10 lg:flex-row items-center gap-x-10 justify-center py-10 lg:py-14 dark:bg-gray-800\">\n    <div class=\"lg:w-[650px] lg:px-5 flex flex-col gap-y-5\">\n        <h1\n            class=\"text-4xl md:text-5xl xl:text-[50px] leading-[1.2] md:max-w-xl md:mx-auto md:text-center lg:text-left lg:mx-0 lg:max-w-full font-semibold dark:text-white\">\n            Discover the power of streamlined services\n        </h1>\n        <p class=\"text-sm md:max-w-xl md:mx-auto lg:mx-0 lg:max-w-full md:text-center lg:text-left dark:text-gray-300\">\n            With\n            efficient services available online, you can simplify your tasks and save valuable time.</p>\n        <div class=\"flex gap-x-5 flex-col gap-y-2.5 lg:flex-row\">\n            <a href=\"#\"\n                class=\"flex w-full lg:w-fit items-center text-white justify-center rounded-lg bg-[#1053F3] px-6 py-2.5 font-semibold hover:shadow-lg hover:drop-shadow transition duration-200\"><span>Get\n                    started\n                </span>\n            </a>\n            <a href=\"#\"\n                class=\"flex w-full lg:w-fit items-center text-[#1053F3] justify-center rounded-lg border border-[#6A65FF] px-6 py-2.5 font-semibold hover:shadow-lg hover:drop-shadow transition duration-200 bg-[#5138EE]/10 dark:text-white dark:bg-transparent dark:border-gray-500/50\"><span>Learn\n                    more\n                </span>\n            </a>\n        </div>\n    </div>\n    <div class=\"hero-image md:px-5 lg:px-0 w-full lg:w-1/2 rounded-3xl md:pt-2 lg:pt-0 relative isolate z-10\">\n        <img class=\"rounded-3xl w-full\"\n            src=\"https://images.unsplash.com/photo-1590650516494-0c8e4a4dd67e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NzEyNjZ8MHwxfHNlYXJjaHwxMnx8c2VydmljZXxlbnwwfDB8fHwxNzEyMjIyNjQ3fDA&ixlib=rb-4.0.3&q=80&w=1080\"\n            alt=\"\">\n    </div>\n</div>"
+  }
+}

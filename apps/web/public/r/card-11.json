@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-11",
+  "type": "registry:ui",
+  "title": "Card",
+  "description": "Card — Polished content card component featuring media preview, structured header, description, and interactive Tailwind CSS actions.",
+  "author": "Liber UI",
+  "categories": [
+    "card"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/card-11.tsx",
+      "content": "import * as React from \"react\"\n\nfunction Card11({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"card-11\"\n      className={className}\n      {...props}\n    >\n      <div className=\"flex min-h-screen items-center justify-center bg-yellow-500 text-black rounded\">\n        <div className=\"max-w-sm bg-white p-6 rounded-xl space-y-2  border-t-2 border-l-2  border-r-8 border-b-8 border-black\">\n          <img src=\"https://svgur.com/i/1BbM.svg\" alt=\"\"  className=\"rounded-xl \"/>\n          <button className=\"bg-yellow-500 rounded-md p-2 text-sm font-bold\">Learning</button>\n          <p className=\"\">Published 21 Dec 2023</p>\n          <h1 className=\"font-bold text-2xl\">HTML & CSS foundations</h1>\n          <p className=\"\">These languages are the backbone of every website, defining structure, content, and presentation.</p>\n      \n      \n      <div className=\"flex  items-center space-x-4 \" >\n        <img src=\"https://i.ibb.co/6FD1R8H/image-avatar.webp\" alt=\"\" className=\" h-10 w-10 \" />\n      <h1 className=\"font-bold\">Greg Hooper</h1>\n      \n      </div>\n        </div>\n      </div>\n    </div>\n  )\n}\n\nexport { Card11 }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "card"
+    ],
+    "rawHtml": "<div class=\"flex min-h-screen items-center justify-center bg-yellow-500 text-black rounded\">\n  <div class=\"max-w-sm bg-white p-6 rounded-xl space-y-2  border-t-2 border-l-2  border-r-8 border-b-8 border-black\">\n    <img src=\"https://svgur.com/i/1BbM.svg\" alt=\"\"  class=\"rounded-xl \"/>\n    <button class=\"bg-yellow-500 rounded-md p-2 text-sm font-bold\">Learning</button>\n    <p class=\"\">Published 21 Dec 2023</p>\n    <h1 class=\"font-bold text-2xl\">HTML & CSS foundations</h1>\n    <p class=\"\">These languages are the backbone of every website, defining structure, content, and presentation.</p>\n\n\n<div class=\"flex  items-center space-x-4 \" >\n  <img src=\"https://i.ibb.co/6FD1R8H/image-avatar.webp\" alt=\"\" class=\" h-10 w-10 \">\n<h1 class=\"font-bold\">Greg Hooper</h1>\n\n</div>\n  </div>\n</div>"
+  }
+}

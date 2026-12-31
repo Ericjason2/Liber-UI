@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-neon-purple-super",
+  "type": "registry:ui",
+  "title": "button-neon-purple-super",
+  "description": "button-neon-purple-super — Interactive call-to-action component featuring smooth transitions, state variants, and clean Tailwind classes.",
+  "author": "Liber UI",
+  "categories": [
+    "button"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/button-neon-purple-super.tsx",
+      "content": "import * as React from \"react\"\n\nfunction ButtonNeonPurpleSuper({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"button-neon-purple-super\"\n      className={className}\n      {...props}\n    >\n      <button>\n        I love Islam\n      </button>\n    </div>\n  )\n}\n\nexport { ButtonNeonPurpleSuper }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "button"
+    ],
+    "rawHtml": "<button>\n  I love Islam\n</button>"
+  }
+}

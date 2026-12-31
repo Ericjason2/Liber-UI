@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "call-to-action-component",
+  "type": "registry:ui",
+  "title": "Call to action component",
+  "description": "Call to action component — Interactive call-to-action component featuring smooth transitions, state variants, and clean Tailwind classes.",
+  "author": "Liber UI",
+  "categories": [
+    "button"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/call-to-action-component.tsx",
+      "content": "import * as React from \"react\"\n\nfunction CallToActionComponent({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"call-to-action-component\"\n      className={className}\n      {...props}\n    >\n      <div className=\"max-w-screen-xl mx-auto px-6 md:px-8 lg:px-12 pt-6 lg:pt-12 pb-6 lg:pb-12\">\n          <div className=\"bg-yellow-100 py-8 lg:py-12 px-6 relative text-center\">\n              <p className=\"text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-800 mb-4\">\n                  Start monitoring your websites with our bot\n              </p>\n              <p className=\"prose lg:prose-lg xl:prose-2xl mx-auto\">Monitor 5 sites for just €5 per month</p>\n              <div className=\"h-12 w-12 bg-yellow-100 left-1/2 -ml-6 -bottom-6 absolute transform rotate-45\">&nbsp;</div>\n          </div>\n          <div className=\"pt-12 lg:pt-16 text-center\">\n              <a href=\"#\"\n                  className=\"bg-indigo-600 hover:bg-indigo-700 transition ease-in-out duration-150 text-base text-white px-4 lg:px-8 py-4 inline-block font-bold rounded-md shadow-xl\">\n                  Start your free 7-day trial</a>\n              <p className=\"pt-4\">No credit card required, cancel anytime.</p>\n          </div>\n      </div>\n    </div>\n  )\n}\n\nexport { CallToActionComponent }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "call-to-action"
+    ],
+    "rawHtml": "<div class=\"max-w-screen-xl mx-auto px-6 md:px-8 lg:px-12 pt-6 lg:pt-12 pb-6 lg:pb-12\">\n    <div class=\"bg-yellow-100 py-8 lg:py-12 px-6 relative text-center\">\n        <p class=\"text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-800 mb-4\">\n            Start monitoring your websites with our bot\n        </p>\n        <p class=\"prose lg:prose-lg xl:prose-2xl mx-auto\">Monitor 5 sites for just €5 per month</p>\n        <div class=\"h-12 w-12 bg-yellow-100 left-1/2 -ml-6 -bottom-6 absolute transform rotate-45\">&nbsp;</div>\n    </div>\n    <div class=\"pt-12 lg:pt-16 text-center\">\n        <a href=\"#\"\n            class=\"bg-indigo-600 hover:bg-indigo-700 transition ease-in-out duration-150 text-base text-white px-4 lg:px-8 py-4 inline-block font-bold rounded-md shadow-xl\">\n            Start your free 7-day trial</a>\n        <p class=\"pt-4\">No credit card required, cancel anytime.</p>\n    </div>\n</div>"
+  }
+}

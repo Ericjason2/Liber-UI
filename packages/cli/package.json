@@ -1,6 +1,6 @@
 {
   "name": "@liber-ui/cli",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Command line interface for installing Liber UI logos, components, themes, and fonts.",
   "type": "module",
   "bin": {
@@ -18,11 +18,12 @@
   "keywords": [
     "liber",
     "cli",
-    "shadcn",
     "logos",
     "svg",
     "react",
-    "components"
+    "components",
+    "themes",
+    "fonts"
   ],
   "author": "Liber Team",
   "license": "MIT",

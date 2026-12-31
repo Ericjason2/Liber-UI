@@ -1,0 +1,40 @@
+name: Bug Report
+description: Report a bug on the Liber UI website, CLI, CDN, or npm packages.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly and what you expected instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Web app (liber-ui-delta.vercel.app)
+        - CLI (@liber-ui/cli)
+        - Packages (@liber-ui/logo, @liber-ui/svg, @liber-ui/core)
+        - CDN / API (/api/*, /svg/*, /r/*)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run '...'
+        2. Open '...'
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Node.js version, OS, browser, or package version (if applicable).
+      placeholder: "Node 22, Windows 11 / macOS, @liber-ui/cli@0.1.2"

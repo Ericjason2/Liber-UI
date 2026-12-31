@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "zoom-in-effect-card",
+  "type": "registry:ui",
+  "title": "zoom in effect card",
+  "description": "zoom in effect card — Polished content card component featuring media preview, structured header, description, and interactive Tailwind CSS actions.",
+  "author": "Liber UI",
+  "categories": [
+    "card"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/zoom-in-effect-card.tsx",
+      "content": "import * as React from \"react\"\n\nfunction ZoomInEffectCard({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"zoom-in-effect-card\"\n      className={className}\n      {...props}\n    >\n      <div className=\"bg-white dark:bg-gray-800 flex justify-center items-center w-screen h-screen p-5\">\n        <div className=\"border shadow-teal-300 shadow-md max-w-xl p-2 rounded-lg dark:bg-gray-700 dark:text-gray-300\">\n          \n          <div className=\"overflow-hidden\">\n            <img \n              src=\"https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70\" \n              alt=\"Scenic View\" \n              className=\"w-full h-auto transition-transform duration-300 ease-in-out hover:scale-110\" \n            />\n          </div>\n        </div>\n      </div>\n    </div>\n  )\n}\n\nexport { ZoomInEffectCard }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "card"
+    ],
+    "rawHtml": "<div class=\"bg-white dark:bg-gray-800 flex justify-center items-center w-screen h-screen p-5\">\n  <div class=\"border shadow-teal-300 shadow-md max-w-xl p-2 rounded-lg dark:bg-gray-700 dark:text-gray-300\">\n    \n    <div class=\"overflow-hidden\">\n      <img \n        src=\"https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70\" \n        alt=\"Scenic View\" \n        class=\"w-full h-auto transition-transform duration-300 ease-in-out hover:scale-110\" \n      />\n    </div>\n  </div>\n</div>"
+  }
+}

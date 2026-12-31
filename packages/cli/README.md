@@ -1,29 +1,38 @@
-# @liber/cli
+# @liber-ui/cli
 
-> Official CLI for **Liber UI** – Install logos, components, color themes, and fonts directly into your React, Next.js, and Vite projects.
+> Official CLI for **Liber UI** – Install logos, components, animations, color themes, and fonts directly into your React, Next.js, and Vite projects.
 
-[![npm version](https://img.shields.io/npm/v/@liber/cli.svg)](https://www.npmjs.com/package/@liber/cli)
+[![npm version](https://img.shields.io/npm/v/@liber-ui/cli.svg)](https://www.npmjs.com/package/@liber-ui/cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 ---
 
 ## Quick Start
 
-You don't need to install anything globally. Run directly with `npx`:
+You don't need to install anything globally. Run directly with `pnpm dlx`, `npx`, `yarn dlx`, or `bunx`:
 
 ```bash
-# Initialize liber configuration in your project
-npx @liber/cli init
+# pnpm
+pnpm dlx @liber-ui/cli init
+pnpm dlx @liber-ui/cli add docker
 
-# Add a logo or component directly to your project
-npx @liber/cli add docker
-npx @liber/cli add react github typescript
+# npm
+npx @liber-ui/cli add react github typescript
 
-# Search for available resources
-npx @liber/cli search database
+# yarn
+yarn dlx @liber-ui/cli search database
 
-# Inspect a component before downloading
-npx @liber/cli view docker
+# bun
+bunx @liber-ui/cli view docker
+```
+
+Or install it as a dev dependency:
+
+```bash
+pnpm add -D @liber-ui/cli
+npm install -D @liber-ui/cli
+yarn add -D @liber-ui/cli
+bun add -D @liber-ui/cli
 ```
 
 ---
@@ -32,11 +41,11 @@ npx @liber/cli view docker
 
 | Command | Description | Example |
 |---|---|---|
-| `init` | Initializes a `liber.json` config file | `npx @liber/cli init` |
-| `add <slug...>` | Downloads components and writes them to your project | `npx @liber/cli add docker --variant color` |
-| `search <term>` | Searches the catalog for logos and components | `npx @liber/cli search devops` |
-| `view <slug>` | Displays metadata and available variants for an item | `npx @liber/cli view postgresql` |
-| `diff <slug>` | Compares your local file with the upstream registry | `npx @liber/cli diff docker` |
+| `init` | Initializes a `liber.json` config file | `npx @liber-ui/cli init` |
+| `add <slug...>` | Downloads components and writes them to your project | `npx @liber-ui/cli add docker --variant color` |
+| `search <term>` | Searches the catalog for logos and components | `npx @liber-ui/cli search devops` |
+| `view <slug>` | Displays metadata and available variants for an item | `npx @liber-ui/cli view postgresql` |
+| `diff <slug>` | Compares your local file with the upstream registry | `npx @liber-ui/cli diff docker` |
 
 ### Options for `add`
 - `--format react|svg` : Component format (default: `react`)
@@ -64,7 +73,7 @@ Running `liber init` creates a configuration file in your project root:
 
 ## Monorepo Packages
 
-- [`@liber-ui/react`](https://www.npmjs.com/package/@liber-ui/react) : Pre-compiled tree-shakeable React components
+- [`@liber-ui/logo`](https://www.npmjs.com/package/@liber-ui/logo) : Pre-compiled tree-shakeable React logo components
 - [`@liber-ui/svg`](https://www.npmjs.com/package/@liber-ui/svg) : Raw optimized SVG assets
 - [`@liber-ui/core`](https://www.npmjs.com/package/@liber-ui/core) : Catalog metadata, Zod schemas, and types
 - [`@liber-ui/cli`](https://www.npmjs.com/package/@liber-ui/cli) : This CLI package

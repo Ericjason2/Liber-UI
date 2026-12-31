@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-underline-hover-navbar",
+  "type": "registry:ui",
+  "title": "Animated underline hover navbar",
+  "description": "Animated underline hover navbar — Responsive and accessible navigation bar with logo branding, quick links, dropdowns, and mobile menu support.",
+  "author": "Liber UI",
+  "categories": [
+    "navbar"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/animated-underline-hover-navbar.tsx",
+      "content": "import * as React from \"react\"\n\nfunction AnimatedUnderlineHoverNavbar({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"animated-underline-hover-navbar\"\n      className={className}\n      {...props}\n    >\n      <nav className=\"bg-black h-screen flex justify-center items-center w-screen\">\r\n      \t<ul className=\"text-white flex gap-x-12\">\r\n      \t\t<li className=\"relative table-cell py-2\"><a className=\"inline-block relative no-underline after-line\" href=\"#\">About</a></li>\r\n      \t\t<li className=\"relative table-cell py-2\"><a className=\"inline-block relative no-underline after-line\" href=\"#\">Portfolio</a></li>\r\n      \t\t<li className=\"relative table-cell py-2\"><a className=\"inline-block relative no-underline after-line\" href=\"#\">Blog</a></li>\r\n      \t\t<li className=\"relative table-cell py-2\"><a className=\"inline-block relative no-underline after-line\" href=\"#\">Contact</a></li>\r\n      \t</ul>\r\n      </nav>\n    </div>\n  )\n}\n\nexport { AnimatedUnderlineHoverNavbar }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "navbar"
+    ],
+    "rawHtml": "<nav class=\"bg-black h-screen flex justify-center items-center w-screen\">\r\n\t<ul class=\"text-white flex gap-x-12\">\r\n\t\t<li class=\"relative table-cell py-2\"><a class=\"inline-block relative no-underline after-line\" href=\"#\">About</a></li>\r\n\t\t<li class=\"relative table-cell py-2\"><a class=\"inline-block relative no-underline after-line\" href=\"#\">Portfolio</a></li>\r\n\t\t<li class=\"relative table-cell py-2\"><a class=\"inline-block relative no-underline after-line\" href=\"#\">Blog</a></li>\r\n\t\t<li class=\"relative table-cell py-2\"><a class=\"inline-block relative no-underline after-line\" href=\"#\">Contact</a></li>\r\n\t</ul>\r\n</nav>"
+  }
+}

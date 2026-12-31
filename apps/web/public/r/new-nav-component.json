@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "new-nav-component",
+  "type": "registry:ui",
+  "title": "New Nav Component",
+  "description": "New Nav Component — Responsive and accessible navigation bar with logo branding, quick links, dropdowns, and mobile menu support.",
+  "author": "Liber UI",
+  "categories": [
+    "navbar"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/new-nav-component.tsx",
+      "content": "import * as React from \"react\"\n\nfunction NewNavComponent({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"new-nav-component\"\n      className={className}\n      {...props}\n    >\n      <nav className=\"bg-red-100 py-4 px-2 flex justify-between\">\n        <div>\n          <button className=\"bg-white rounded shadow-md px-2 py-1\">\n            Login\n          </button>\n          <button className=\"bg-white rounded shadow-md px-2 py-1\">\n            Register\n          </button>\n        </div>\n      \n        <h1 className=\"text-3xl\">\n          Logo\n        </h1>\n        \n        <ul className=\"list-style-none flex pl-4\">  \n          <li className=\"bg-gray-600 px-2 py-1 mx-2 rounded shadow-sm\">\n            <a href=\"#\" className=\"text-blue-100 hover:text-blue-100 transition-all duration-150\">Home</a>\n          </li>\n          <li className=\"bg-gray-600 px-2 py-1 mx-2 rounded shadow-sm\">\n            <a href=\"#\" className=\"text-blue-100 hover:text-blue-100 transition-all duration-150\">About</a>\n          </li>\n          <li className=\"bg-gray-600 px-2 py-1 mx-2 rounded shadow-sm\">\n            <a href=\"#\" className=\"text-blue-100 hover:text-blue-100 transition-all duration-150\">Contact</a>\n          </li>\n        </ul>\n      </nav>\n    </div>\n  )\n}\n\nexport { NewNavComponent }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "navbar",
+      "header"
+    ],
+    "rawHtml": "<nav class=\"bg-red-100 py-4 px-2 flex justify-between\">\n  <div>\n    <button class=\"bg-white rounded shadow-md px-2 py-1\">\n      Login\n    </button>\n    <button class=\"bg-white rounded shadow-md px-2 py-1\">\n      Register\n    </button>\n  </div>\n\n  <h1 class=\"text-3xl\">\n    Logo\n  </h1>\n  \n  <ul class=\"list-style-none flex pl-4\">  \n    <li class=\"bg-gray-600 px-2 py-1 mx-2 rounded shadow-sm\">\n      <a href=\"#\" class=\"text-blue-100 hover:text-blue-100 transition-all duration-150\">Home</a>\n    </li>\n    <li class=\"bg-gray-600 px-2 py-1 mx-2 rounded shadow-sm\">\n      <a href=\"#\" class=\"text-blue-100 hover:text-blue-100 transition-all duration-150\">About</a>\n    </li>\n    <li class=\"bg-gray-600 px-2 py-1 mx-2 rounded shadow-sm\">\n      <a href=\"#\" class=\"text-blue-100 hover:text-blue-100 transition-all duration-150\">Contact</a>\n    </li>\n  </ul>\n</nav>"
+  }
+}

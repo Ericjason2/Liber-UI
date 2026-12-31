@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tailwind-aops-demo-ii",
+  "type": "registry:ui",
+  "title": "Tailwind AoPS Demo II",
+  "description": "Tailwind AoPS Demo II — Polished content card component featuring media preview, structured header, description, and interactive Tailwind CSS actions.",
+  "author": "Liber UI",
+  "categories": [
+    "card"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/tailwind-aops-demo-ii.tsx",
+      "content": "import * as React from \"react\"\n\nfunction TailwindAopsDemoIi({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"tailwind-aops-demo-ii\"\n      className={className}\n      {...props}\n    >\n      <div>\n          \n          <img src=\"https://s3.amazonaws.com/production.mediajoint.prx.org/public/piece_images/740477/ep109_800x800_small.jpg\" />\n          \n          <p>Richard Rusczyk</p>\n          <p>the Art of Problem Solving, CEO</p>\n          <p>Richard is one of the co-authors of the Art of\n              Problem Solving classic textbooks: the Art of\n              Problem Solving's Intermediate Algebra and\n              Prealgebra as well as the author of the Art\n              of Problem Solving's Introduction to Algebra,\n              Introduction to Geometry, and Precalculus.\n          </p>\n      </div>\n    </div>\n  )\n}\n\nexport { TailwindAopsDemoIi }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "card"
+    ],
+    "rawHtml": "<div>\n    <!-- Googled RR photo -->\n    <img src=\"https://s3.amazonaws.com/production.mediajoint.prx.org/public/piece_images/740477/ep109_800x800_small.jpg\" />\n    <!-- Given copy -->\n    <p>Richard Rusczyk</p>\n    <p>the Art of Problem Solving, CEO</p>\n    <p>Richard is one of the co-authors of the Art of\n        Problem Solving classic textbooks: the Art of\n        Problem Solving's Intermediate Algebra and\n        Prealgebra as well as the author of the Art\n        of Problem Solving's Introduction to Algebra,\n        Introduction to Geometry, and Precalculus.\n    </p>\n</div>"
+  }
+}

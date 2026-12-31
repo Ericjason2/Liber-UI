@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "department-card",
+  "type": "registry:ui",
+  "title": "Department Card",
+  "description": "Department Card — Polished content card component featuring media preview, structured header, description, and interactive Tailwind CSS actions.",
+  "author": "Liber UI",
+  "categories": [
+    "card"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/department-card.tsx",
+      "content": "import * as React from \"react\"\n\nfunction DepartmentCard({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"department-card\"\n      className={className}\n      {...props}\n    >\n      <div\n          className=\"mx-auto mt-20 w-64 h-64 border border-gray-100 rounded-xl overflow-hidden relative shadow-md shadow-blue-50 p-5 flex items-center justify-center flex-col gap-y-10\">\n          <div className=\" h-96 absolute -top-20 -right-52 -z-10 opacity-15\">\n              <img src=\"http://localhost:4200/assets/img/geometric.png\" className=\"w-full h-full\" />\n          </div>\n          <div className=\"w-20 h-20 border border-transparent bg-slate-100 p-4 rounded-full\">\n              <img src=\"https://cdn-icons-png.freepik.com/256/10251/10251019.png?uid=R136644566&ga=GA1.1.1454298748.1702022622&semt=ais_hybrid\" className=\"w-full h-full object-cover bg-center\" />\n          </div>\n          <div className=\"text-center\">\n              <label className=\"text-2xl font-bold tracking-wide text-black block \">Cardiology</label>\n              <label className=\"text-sm font-medium tracking-wide text-slate-500 block\">20+ Doctors</label>\n          </div>\n      </div>\n    </div>\n  )\n}\n\nexport { DepartmentCard }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "card"
+    ],
+    "rawHtml": "<div\n    class=\"mx-auto mt-20 w-64 h-64 border border-gray-100 rounded-xl overflow-hidden relative shadow-md shadow-blue-50 p-5 flex items-center justify-center flex-col gap-y-10\">\n    <div class=\" h-96 absolute -top-20 -right-52 -z-10 opacity-15\">\n        <img src=\"http://localhost:4200/assets/img/geometric.png\" class=\"w-full h-full\">\n    </div>\n    <div class=\"w-20 h-20 border border-transparent bg-slate-100 p-4 rounded-full\">\n        <img src=\"https://cdn-icons-png.freepik.com/256/10251/10251019.png?uid=R136644566&ga=GA1.1.1454298748.1702022622&semt=ais_hybrid\" class=\"w-full h-full object-cover bg-center\">\n    </div>\n    <div class=\"text-center\">\n        <label class=\"text-2xl font-bold tracking-wide text-black block \">Cardiology</label>\n        <label class=\"text-sm font-medium tracking-wide text-slate-500 block\">20+ Doctors</label>\n    </div>\n</div>"
+  }
+}

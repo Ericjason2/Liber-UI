@@ -1,0 +1,31 @@
+name: Feature or Asset Request
+description: Propose a new feature, logo, UI component, animation, theme, or font.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request type
+      options:
+        - New Logo
+        - New UI Component
+        - New Color Theme
+        - New Animation
+        - New Font
+        - Feature / DX Improvement
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Description
+      description: Describe the asset or feature, including official brand/license links when requesting an asset.
+    validations:
+      required: true
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to submit a Pull Request for this

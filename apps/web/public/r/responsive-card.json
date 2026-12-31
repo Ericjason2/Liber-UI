@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "responsive-card",
+  "type": "registry:ui",
+  "title": "Responsive Card",
+  "description": "Responsive Card — Polished content card component featuring media preview, structured header, description, and interactive Tailwind CSS actions.",
+  "author": "Liber UI",
+  "categories": [
+    "card"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/responsive-card.tsx",
+      "content": "import * as React from \"react\"\n\nfunction ResponsiveCard({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"responsive-card\"\n      className={className}\n      {...props}\n    >\n      <div className=\"flex flex-col p-2 w-full rounded-xl md:max-w-xs shadow-md \">\r\n        <div className=\"flex justify-center\">\r\n          <p className=\"font-bold pb-3 text-base sm:text-lg\">\r\n            Subscribe to Premium\r\n          </p>\r\n        </div>\r\n        <div className=\"flex justify-center\">\r\n          <p className=\"w-full font-light sm:test-center text-start text-xs md:text-base\">\r\n            Enjoy exclusive features and content with our premium\r\n            subscription.\r\n          </p>\r\n        </div>\r\n        <div className=\"flex justify-center pt-4\">\r\n          <button className=\"p-2 px-4 bg-[#009ED8] hover:bg-[#009ed8e5] text-white rounded-full text-sm\">\r\n                    SUBSCRIBE\r\n                  </button>\r\n        </div>\r\n      </div>\n    </div>\n  )\n}\n\nexport { ResponsiveCard }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "card"
+    ],
+    "rawHtml": "<div class=\"flex flex-col p-2 w-full rounded-xl md:max-w-xs shadow-md \">\r\n  <div class=\"flex justify-center\">\r\n    <p class=\"font-bold pb-3 text-base sm:text-lg\">\r\n      Subscribe to Premium\r\n    </p>\r\n  </div>\r\n  <div class=\"flex justify-center\">\r\n    <p class=\"w-full font-light sm:test-center text-start text-xs md:text-base\">\r\n      Enjoy exclusive features and content with our premium\r\n      subscription.\r\n    </p>\r\n  </div>\r\n  <div class=\"flex justify-center pt-4\">\r\n    <button class=\"p-2 px-4 bg-[#009ED8] hover:bg-[#009ed8e5] text-white rounded-full text-sm\">\r\n              SUBSCRIBE\r\n            </button>\r\n  </div>\r\n</div>"
+  }
+}

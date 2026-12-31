@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "motfx-loading",
+  "type": "registry:ui",
+  "title": "Motfx loading",
+  "description": "Motfx loading — Interactive call-to-action component featuring smooth transitions, state variants, and clean Tailwind classes.",
+  "author": "Liber UI",
+  "categories": [
+    "button"
+  ],
+  "dependencies": [],
+  "files": [
+    {
+      "path": "components/ui/motfx-loading.tsx",
+      "content": "import * as React from \"react\"\n\nfunction MotfxLoading({\n  className,\n  ...props\n}: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"motfx-loading\"\n      className={className}\n      {...props}\n    >\n      <div className=\"relative flex justify-center items-center\">\n          <div className=\"absolute animate-spin rounded-full h-32 w-32 border-t-4 border-b-4 border-orange-500\"></div>\n          <img src=\"https://dev-portal.motforex.com/_next/image?url=https://cdn.motforex.com/motforex/logo/logo.webp&w=48&q=75\"  className=\"rounded-full h-20 w-20\" />\n      </div>\n    </div>\n  )\n}\n\nexport { MotfxLoading }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "meta": {
+    "kind": "component",
+    "tags": [
+      "button"
+    ],
+    "rawHtml": "<div class=\"relative flex justify-center items-center\">\n    <div class=\"absolute animate-spin rounded-full h-32 w-32 border-t-4 border-b-4 border-orange-500\"></div>\n    <img src=\"https://dev-portal.motforex.com/_next/image?url=https://cdn.motforex.com/motforex/logo/logo.webp&w=48&q=75\"  class=\"rounded-full h-20 w-20\">\n</div>"
+  }
+}
