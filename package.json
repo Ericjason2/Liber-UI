@@ -33,7 +33,7 @@
     "tsx": "^4.23.15",
     "@next/eslint-plugin-next": "^16.4.3",
     "eslint": "^10.13.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "prettier": "^3.9.10",
     "prettier-plugin-tailwindcss": "^0.8.1",
